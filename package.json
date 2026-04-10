@@ -1,0 +1,13 @@
+{
+    "name": "wcag-check-action",
+    "version": "1.0.0",
+    "description": "GitHub Action for automated WCAG accessibility checking",
+    "main": "index.js",
+    "dependencies": {
+        "@actions/core": "^1.10.0",
+        "pa11y": "^9.1.1"
+    },
+    "keywords": ["wcag", "accessibility", "a11y", "github-action"],
+    "author": "NeoSmith",
+    "license": "MIT"
+}

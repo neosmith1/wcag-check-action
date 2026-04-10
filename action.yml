@@ -1,0 +1,31 @@
+name: 'WCAG Accessibility Check'
+description: 'Automated WCAG accessibility checking for your website. Catches missing alt text, broken ARIA, heading hierarchy issues, and more.'
+author: 'NeoSmith'
+branding:
+  icon: 'check-circle'
+  color: 'blue'
+
+inputs:
+  url:
+    description: 'URL to check for accessibility'
+    required: true
+  threshold:
+    description: 'Minimum accessibility score (0-100) to pass'
+    required: false
+    default: '70'
+  fail-on-violations:
+    description: 'Fail the check if violations are found'
+    required: false
+    default: 'false'
+
+outputs:
+  score:
+    description: 'Accessibility score (0-100)'
+  violation-count:
+    description: 'Number of accessibility violations found'
+  wcag-level:
+    description: 'WCAG compliance level (Failed, A, AA, AAA)'
+
+runs:
+  using: 'node20'
+  main: 'index.js'
